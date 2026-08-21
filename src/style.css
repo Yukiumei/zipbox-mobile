@@ -1,0 +1,48 @@
+:root {
+  --primary: #4f6ef7;
+  --primary-dark: #3b55d9;
+  --primary-light: #eef1ff;
+  --text-main: #1e2952;
+  --text-sub: #8a93b2;
+  --bg: #f4f6fb;
+  --card: #ffffff;
+  --danger: #f0544f;
+  --success: #2eb872;
+  --radius: 16px;
+}
+
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family:
+    -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Helvetica Neue',
+    'Microsoft YaHei', sans-serif;
+  background: var(--bg);
+  color: var(--text-main);
+  font-size: 16px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  overscroll-behavior-y: none;
+}
+
+#app {
+  min-height: 100vh;
+  min-height: 100dvh;
+}
+
+button {
+  font-family: inherit;
+}
+
+input {
+  font-family: inherit;
+}
