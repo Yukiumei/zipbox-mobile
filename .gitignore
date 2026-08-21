@@ -1,0 +1,5 @@
+# IgnoreKit
+# Added from VS Code Explorer
+/dist/
+/node_modules/
+# End IgnoreKit
